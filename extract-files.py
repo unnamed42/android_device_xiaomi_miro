@@ -92,6 +92,6 @@ module = ExtractUtilsModule(
 
 if __name__ == '__main__':
     utils = ExtractUtils.device_with_common(
-        module, 'sm8750-common', module.vendor
+        module, 'miro/common', module.vendor
     )
     utils.run()
