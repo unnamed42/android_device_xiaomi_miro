@@ -1,0 +1,7 @@
+#
+# 文件系统与用户镜像
+#
+TARGET_FS_CONFIG_GEN := $(COMMON_PATH)/configs/config.fs
+
+TARGET_USERIMAGES_USE_EXT4 := true
+TARGET_USERIMAGES_USE_F2FS := true

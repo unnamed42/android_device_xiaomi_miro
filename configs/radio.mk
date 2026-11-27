@@ -1,0 +1,5 @@
+#
+# Radio / Audio 平台能力
+#
+ENABLE_VENDOR_RIL_SERVICE := true
+BOARD_SUPPORTS_OPENSOURCE_STHAL := true
