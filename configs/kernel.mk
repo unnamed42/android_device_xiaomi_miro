@@ -4,7 +4,7 @@
 # Stock kernel version string: `uname -r`-style localversion used by the stock
 # vendor_dlkm/system_dlkm module directories. Re-derive it from the stock ROM if
 # the kernel baseline changes. OS3.0.302.0 ships 6.6.118.
-MIRO_KERNEL_VERSION := 6.6.118-android15-8-ge56cf6b09cca-ab15511674-4k
+MIRO_KERNEL_VERSION := 6.6.118-android15-8-gf72a02f47f4b-abogki551678766-4k
 
 # DTB / DTBO
 BOARD_PREBUILT_DTBOIMAGE := $(KERNEL_PATH)/dtbo.img
