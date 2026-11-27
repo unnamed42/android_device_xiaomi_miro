@@ -24,8 +24,8 @@ include device/xiaomi/sm8750-common/BoardConfigCommon.mk
 # it *after* the include (Make variables are assigned eagerly). Timestamp is
 # 2026-08-01 00:00:00 UTC. Drop this block once sm8750-common is bumped past
 # 2026-08-01. See docs/maintenance.md §B.
-XIAOMI_SM8750_SECURITY_PATCH := 2026-08-01
-XIAOMI_SM8750_SECURITY_PATCH_TIMESTAMP := 1785542400
+XIAOMI_SM8750_SECURITY_PATCH := 2026-09-01
+XIAOMI_SM8750_SECURITY_PATCH_TIMESTAMP := 1788220800
 
 BOOT_SECURITY_PATCH := $(XIAOMI_SM8750_SECURITY_PATCH)
 VENDOR_SECURITY_PATCH := $(XIAOMI_SM8750_SECURITY_PATCH)

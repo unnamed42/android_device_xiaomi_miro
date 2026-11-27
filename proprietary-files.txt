@@ -1877,8 +1877,6 @@ vendor/bin/fmconfig
 vendor/bin/fmfactorytest
 vendor/bin/fmfactorytestserver
 vendor/bin/ftmdaemon
-vendor/bin/getfattr
-vendor/bin/getopt
 vendor/bin/hal_proxy_daemon
 vendor/bin/hypsys_vendor
 vendor/bin/ioprofiler
@@ -1907,7 +1905,6 @@ vendor/bin/qttestclient
 vendor/bin/qttestservice
 vendor/bin/qwes_cli
 vendor/bin/rpmbClient
-vendor/bin/setfattr
 vendor/bin/show_reserved_mem
 vendor/bin/sigma_dut
 vendor/bin/smcinvoke_example

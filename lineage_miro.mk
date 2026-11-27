@@ -22,10 +22,10 @@ PRODUCT_NAME := lineage_miro
 
 # Stock build identity (used for Play Integrity / assorted device checks).
 # TODO(miro): replace with the exact BuildFingerprint/AOSP build id read from the
-# extracted OS3.0.302.0.WOMIDXM (Android 16 / HyperOS 3) system build.prop.
+# extracted OS3.0.303.0.WOMMIXM (Android 16 / HyperOS 3) system build.prop.
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="missi-user 16 AQ3A.250605.031.A3 OS3.0.302.0.WOMIDXM release-keys" \
-    BuildFingerprint=qti/missi/missi:16/AQ3A.250605.031.A3/OS3.0.302.0.WOMIDXM:user/release-keys \
+    BuildDesc="missi-user 16 AQ3A.250605.031.A3 OS3.0.303.0.WOMMIXM release-keys" \
+    BuildFingerprint=qti/missi/missi:16/AQ3A.250605.031.A3/OS3.0.303.0.WOMMIXM:user/release-keys \
     DeviceProduct=miro \
     SystemName=miro_global
 
