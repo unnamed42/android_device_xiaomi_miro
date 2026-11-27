@@ -65,6 +65,31 @@ Redmi K80 Pro / POCO F7 Ultra（`miro`，SM8750 / `sun`）的 LineageOS 24（And
    移除 `avb_keys` 与 `BOARD_MOVE_GSI_AVB_KEYS_TO_VENDOR_BOOT`、内核产物整体
    替换为 OS4 版本。
 
+## 提取产物（构建前必做）
+
+以下两个目录是**生成产物，不入库**：
+
+| 路径 | 内容 | 生成方式 |
+|---|---|---|
+| `device/xiaomi/miro-kernel/` | kernel、dtbo.img、dtb、vendor_dlkm/system_dlkm/vendor_ramdisk 模块 | `extract-kernel-artifacts.sh` |
+| `vendor/xiaomi/{miro,sm8750-common}/` | vendor blobs（约 4.3 GB） | `extract-vendor-blobs.sh` |
+
+生成工具在独立仓库：[unnamed42/android_vendor_blobs_miro](https://github.com/unnamed42/android_vendor_blobs_miro)
+
+```bash
+git clone https://github.com/unnamed42/android_vendor_blobs_miro
+cd android_vendor_blobs_miro
+export LINEAGE_ROOT=/path/to/lineage
+
+# 内核产物
+./extract-kernel-artifacts.sh <miro_images_OS4.0.3.0.XOMCNXM_*.tgz>
+
+# vendor blobs（dump_dir 是解包后的固件目录）
+./extract-vendor-blobs.sh <dump_dir>
+```
+
+> ⚠️ `repo sync --prune` 会删除这两个未受 manifest 管理的目录，需要重新生成。
+
 ## 构建
 
 本设备树依赖 LineageOS 24 源码树，通过 `local_manifests` 引用：
