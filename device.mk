@@ -5,7 +5,7 @@
 #
 
 # Inherit from sm8750-common
-$(call inherit-product, device/xiaomi/sm8750-common/common.mk)
+$(call inherit-product, device/xiaomi/miro/common/common.mk)
 
 # Evolution X: ultrasonic in-display fingerprint sensor
 TARGET_HAS_UDFPS := true

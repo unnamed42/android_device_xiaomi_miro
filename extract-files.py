@@ -20,7 +20,7 @@ from extract_utils.main import (
 
 namespace_imports = [
     'device/xiaomi/miro',
-    'device/xiaomi/sm8750-common',
+    'device/xiaomi/miro/common',
     'hardware/qcom-caf/wlan',
     'hardware/qcom-caf/wlan/qcwcn',
     'hardware/qcom-caf/sm8750',

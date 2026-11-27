@@ -14,7 +14,7 @@ KERNEL_PATH := $(DEVICE_PATH)-kernel
 MIRO_KERNEL_VERSION := 6.6.118-android15-8-ge56cf6b09cca-ab15511674-4k
 
 # Inherit from sm8750-common (A17 / cnb)
-include device/xiaomi/sm8750-common/BoardConfigCommon.mk
+include $(DEVICE_PATH)/common/BoardConfigCommon.mk
 
 # Security patch / AVB rollback indexes.
 #
