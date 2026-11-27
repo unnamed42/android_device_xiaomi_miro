@@ -30,7 +30,7 @@ include $(DEVICE_PATH)/configs/avb.mk
 include $(DEVICE_PATH)/configs/recovery.mk
 
 # VINTF
-include $(DEVICE_PATH)/configs/vintf.mk
+include $(DEVICE_PATH)/vintf/vintf.mk
 
 # WiFi
 include $(DEVICE_PATH)/configs/wifi.mk
