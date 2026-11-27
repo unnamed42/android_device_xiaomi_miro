@@ -4,10 +4,17 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Inherit from sm8750-common
-$(call inherit-product, device/xiaomi/miro/common/common.mk)
+# 平台层（由原 common/common.mk 拆分到 configs/product/）
+$(call inherit-product, device/xiaomi/miro/configs/product/platform.mk)
+$(call inherit-product, device/xiaomi/miro/configs/product/ota.mk)
+$(call inherit-product, device/xiaomi/miro/configs/product/media.mk)
+$(call inherit-product, device/xiaomi/miro/configs/product/connectivity.mk)
+$(call inherit-product, device/xiaomi/miro/configs/product/peripherals.mk)
+$(call inherit-product, device/xiaomi/miro/configs/product/rootdir.mk)
+$(call inherit-product, device/xiaomi/miro/configs/product/overlay.mk)
+$(call inherit-product, device/xiaomi/miro/configs/product/display.mk)
 
-# Evolution X: ultrasonic in-display fingerprint sensor
+# 设备层：超声屏下指纹
 TARGET_HAS_UDFPS := true
 
 # Soong namespaces
