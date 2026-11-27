@@ -4,9 +4,9 @@
 BOARD_AVB_ENABLE := true
 BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --flags 3
 
-# TODO(miro): 官方 common 已在 2026-10 删除该项（avb_keys 只对 GSI 有用，
-# AOSP 已移到 host 侧处理）。下一步连同 fstab 的 avb_keys 一起移除。
-BOARD_MOVE_GSI_AVB_KEYS_TO_VENDOR_BOOT := true
+# 已按 LineageOS 官方 sm8750-common 2026-10 的修复移除
+# BOARD_MOVE_GSI_AVB_KEYS_TO_VENDOR_BOOT：avb_keys 只对 GSI 有用，
+# AOSP 已在 host 侧处理。
 
 BOARD_AVB_BOOT_KEY_PATH := external/avb/test/data/testkey_rsa4096.pem
 BOARD_AVB_BOOT_ALGORITHM := SHA256_RSA4096

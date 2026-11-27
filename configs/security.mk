@@ -6,9 +6,10 @@
 # and every index the common tree derived from it *after* the include
 # (Make variables are assigned eagerly).
 #
-# 当前保留 303 时期的 2026-09-01，改 OS4 值属于下一步“填值”，不在本次拆分范围。
-XIAOMI_SM8750_SECURITY_PATCH := 2026-09-01
-XIAOMI_SM8750_SECURITY_PATCH_TIMESTAMP := 1788220800
+# 值来自 HyperOS 4 OS4.0.3.0.XOMCNXM 的 platform_security_patch.txt（2026-10-01），
+# timestamp 取自其 vbmeta_system 的 Rollback Index（1790812800）。
+XIAOMI_SM8750_SECURITY_PATCH := 2026-10-01
+XIAOMI_SM8750_SECURITY_PATCH_TIMESTAMP := 1790812800
 
 BOOT_SECURITY_PATCH := $(XIAOMI_SM8750_SECURITY_PATCH)
 VENDOR_SECURITY_PATCH := $(XIAOMI_SM8750_SECURITY_PATCH)
